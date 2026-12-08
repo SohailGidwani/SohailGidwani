@@ -46,6 +46,24 @@
   </tr>
   <tr>
     <td align="center">
+      <a href="https://sohailgidwani.app/projects/looped-transformer">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SohailGidwani/SohailGidwani/main/work-looped_dark.svg">
+          <img alt="Looped Transformer Study, ML research for USC CSCI 566. Can a neural network learn how long to think? The looped Transformer memorized its training puzzles, so 13 experiments traced where it broke. Led a team of four." src="https://raw.githubusercontent.com/SohailGidwani/SohailGidwani/main/work-looped_light.svg" width="428">
+        </picture>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://sohailgidwani.app/projects/footnote">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SohailGidwani/SohailGidwani/main/work-footnote_dark.svg">
+          <img alt="Footnote, wearable AI, built at LA Hacks 2026 with Kartik Pradip Shelar. A smart-glasses app that explains company jargon during meetings on Even Realities G2, tested on real G2 glasses." src="https://raw.githubusercontent.com/SohailGidwani/SohailGidwani/main/work-footnote_light.svg" width="428">
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
       <a href="https://sohailgidwani.app/#experience">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SohailGidwani/SohailGidwani/main/panel-experience_dark.svg">

@@ -71,6 +71,12 @@ const WORK = [
   { id: 'cot', tag: 'AI RESEARCH', title: 'CoT Faithfulness',
     body: ['Does chain-of-thought drive the answer,', 'or rationalise it after the fact?'],
     metric: ['~15,000', ' queries  ·  4 controlled experiments'] },
+  { id: 'looped', tag: 'ML RESEARCH · USC CSCI 566', title: 'Looped Transformer Study',
+    body: ['Can a network learn how long to think?', 'It memorized, so we traced where it broke.'],
+    metric: ['13', ' experiments  ·  led a team of four'] },
+  { id: 'footnote', tag: 'WEARABLE AI · LA HACKS 2026', title: 'Footnote',
+    body: ['Smart-glasses app that explains company', 'jargon during meetings on Even G2.'],
+    metric: ['Real G2', '  ·  built with Kartik Pradip Shelar'] },
 ]
 
 const PANELS = [

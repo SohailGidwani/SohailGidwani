@@ -17,6 +17,8 @@ const work = [
   ['https://sohailgidwani.app/projects/portage','work-portage',"Portage, agentic AI. Autonomous agent that migrates Flask to FastAPI, proven by the repo's own tests. Tested on repos it had never seen, with the limits published."],
   ['https://sohailgidwani.app/projects/knowledge-hub','work-knowledge-hub','Knowledge Hub, applied AI. Local-first documents: OCR, hybrid retrieval, RAG answers with citations. One Postgres store, no vector DB to run.'],
   ['https://sohailgidwani.app/projects/cot-faithfulness','work-cot','CoT Faithfulness, AI research. Does chain-of-thought drive the answer, or rationalise it after the fact? ~15,000 queries across 4 controlled experiments.'],
+  ['https://sohailgidwani.app/projects/looped-transformer','work-looped','Looped Transformer Study, ML research for USC CSCI 566. Can a neural network learn how long to think? The looped Transformer memorized its training puzzles, so 13 experiments traced where it broke. Led a team of four.'],
+  ['https://sohailgidwani.app/projects/footnote','work-footnote','Footnote, wearable AI, built at LA Hacks 2026 with Kartik Pradip Shelar. A smart-glasses app that explains company jargon during meetings on Even Realities G2, tested on real G2 glasses.'],
 ]
 // Two rows of four: eight chips in one row wrap unevenly at GitHub's width.
 const links = [
@@ -46,6 +48,10 @@ ${cell(...work[1], 428)}
   <tr>
 ${cell(...work[2], 428)}
 ${cell(...work[3], 428)}
+  </tr>
+  <tr>
+${cell(...work[4], 428)}
+${cell(...work[5], 428)}
   </tr>
   <tr>
 ${cell('https://sohailgidwani.app/#experience','panel-experience','Experience. October 2025 to now: Research Assistant, Keck School of Medicine, USC. May to July 2025: Senior Software Engineer I, Insaito, Inc. June 2023 to May 2025: Full Stack Software Developer, IIFL Finance Ltd.', 428)}
