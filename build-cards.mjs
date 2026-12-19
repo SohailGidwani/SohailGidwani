@@ -86,7 +86,7 @@ const PANELS = [
     ['JUN 2023 - MAY 2025', 'Full Stack Software Developer', 'IIFL Finance Ltd'],
   ]},
   { id: 'credentials', title: 'EDUCATION  ·  WINS', lines: [
-    ['2025 - 2027', 'M.S. Computer Science', 'USC · GPA 3.75 / 4.0'],
+    ['2025 - 2027', 'M.S. Computer Science', 'USC · GPA 3.83 / 4.0'],
     ['2019 - 2023', 'B.E. Computer Engineering', 'Mumbai · CGPA 9.05 / 10'],
     ['AWARD', 'Certificate of Achievement', 'from the CTO, IIFL Finance'],
   ]},

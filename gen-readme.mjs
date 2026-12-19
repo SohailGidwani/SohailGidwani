@@ -55,7 +55,7 @@ ${cell(...work[5], 428)}
   </tr>
   <tr>
 ${cell('https://sohailgidwani.app/#experience','panel-experience','Experience. October 2025 to now: Research Assistant, Keck School of Medicine, USC. May to July 2025: Senior Software Engineer I, Insaito, Inc. June 2023 to May 2025: Full Stack Software Developer, IIFL Finance Ltd.', 428)}
-${cell('https://sohailgidwani.app/about','panel-credentials','Education and wins. 2025 to 2027: M.S. Computer Science, USC, GPA 3.75 of 4.0. 2019 to 2023: B.E. Computer Engineering, Mumbai, CGPA 9.05 of 10. Award: Certificate of Achievement from the CTO, IIFL Finance.', 428)}
+${cell('https://sohailgidwani.app/about','panel-credentials','Education and wins. 2025 to 2027: M.S. Computer Science, USC, GPA 3.83 of 4.0. 2019 to 2023: B.E. Computer Engineering, Mumbai, CGPA 9.05 of 10. Award: Certificate of Achievement from the CTO, IIFL Finance.', 428)}
   </tr>
 </table>
 

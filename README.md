@@ -75,7 +75,7 @@
       <a href="https://sohailgidwani.app/about">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SohailGidwani/SohailGidwani/main/panel-credentials_dark.svg">
-          <img alt="Education and wins. 2025 to 2027: M.S. Computer Science, USC, GPA 3.75 of 4.0. 2019 to 2023: B.E. Computer Engineering, Mumbai, CGPA 9.05 of 10. Award: Certificate of Achievement from the CTO, IIFL Finance." src="https://raw.githubusercontent.com/SohailGidwani/SohailGidwani/main/panel-credentials_light.svg" width="428">
+          <img alt="Education and wins. 2025 to 2027: M.S. Computer Science, USC, GPA 3.83 of 4.0. 2019 to 2023: B.E. Computer Engineering, Mumbai, CGPA 9.05 of 10. Award: Certificate of Achievement from the CTO, IIFL Finance." src="https://raw.githubusercontent.com/SohailGidwani/SohailGidwani/main/panel-credentials_light.svg" width="428">
         </picture>
       </a>
     </td>
